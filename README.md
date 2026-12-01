@@ -8,6 +8,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/Gaurav06120714?style=flat&color=2dd4bf&labelColor=0d1117&label=Total%20Stars)](https://github.com/Gaurav06120714)
 [![Profile views](https://visitor-badge.laobi.icu/badge?page_id=Gaurav06120714.Gaurav06120714&left_color=0d1117&right_color=2dd4bf&left_text=Profile%20Views)](https://github.com/Gaurav06120714)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2dd4bf?style=flat&color=2dd4bf&labelColor=0d1117&label=Portfolio&logo=vercel&logoColor=white)](https://portfolio-five-roan-39.vercel.app/)
+[![Overlay](https://img.shields.io/badge/overlayai.dev-2dd4bf?style=flat&color=2dd4bf&labelColor=0d1117&label=Overlay&logo=apple&logoColor=white)](https://overlayai.dev)
 
 </div>
 
@@ -15,6 +16,7 @@
 
 ## 🧠 About Me
 
+- 🪟 Made **[Overlay](https://overlayai.dev)**: a free AI interview copilot for Mac, with live transcripts, instant answers and mock interviews, hidden from screen share → **[overlayai.dev](https://overlayai.dev)**
 - 🚀 Building the **Vyro Ecosystem** — a suite of AI-powered apps spanning browser, coding, music, notes & portfolio tools
 - 🍎 Crafting native **macOS tools with Swift** — SwiftUI dashboards, menu bar utilities and performance monitors
 - 🤖 Exploring **AI / ML** in real-world projects — Sign Language Recognition, Job Recommendation, Computer Vision with OpenCV
